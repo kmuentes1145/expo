@@ -1,0 +1,120 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../public/estilos.css">
+     <link href="./estilos.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+<div class="flex flex-col items-center gap-4 py-6 w-full">
+  <!-- Fila 1 -->
+  <div class="flex w-full max-w-[1000px] h-[300px] gap-4">
+    <!-- 30% -->
+    <div class="w-[30%] flex-shrink-0 bg-blue-100 rounded flex items-center justify-center p-4">
+      <button class="bg-red-950 text-red-400 border border-red-400 border-b-4 font-medium overflow-hidden relative px-4 py-2 rounded-md hover:brightness-150 hover:border-t-4 hover:border-b active:opacity-75 outline-none duration-300 group">
+        <span class="bg-red-400 shadow-red-400 absolute -top-[150%] left-0 inline-flex w-80 h-[5px] rounded-md opacity-50 group-hover:top-[150%] duration-500 shadow-[0_0_10px_10px_rgba(0,0,0,0.3)]"></span>
+        Hover
+      </button>
+    </div>
+    <!-- 70% -->
+    <div class="w-[70%] flex-shrink-0 bg-green-100 rounded p-4 overflow-auto">
+      <pre class="text-sm font-mono whitespace-pre-wrap bg-white p-4 rounded-lg border border-gray-200">
+&lt;!-- html y css = tailwind  --&gt;
+&lt;button class=&quot;bg-red-950 text-red-400 border border-red-400 border-b-4 font-medium overflow-hidden relative px-4 py-2 rounded-md hover:brightness-150 hover:border-t-4 hover:border-b active:opacity-75 outline-none duration-300 group&quot;&gt;
+  &lt;span class=&quot;bg-red-400 shadow-red-400 absolute -top-[150%] left-0 inline-flex w-80 h-[5px] rounded-md opacity-50 group-hover:top-[150%] duration-500 shadow-[0_0_10px_10px_rgba(0,0,0,0.3)]&quot;&gt;&lt;/span&gt;
+  Hover 
+&lt;/button&gt;
+      </pre>
+    </div>
+  </div>
+
+  <!-- Fila 2 -->
+  <div class="flex w-full max-w-[1000px] h-[300px] gap-4">
+    <!-- 30% -->
+    <div class="w-[30%] flex-shrink-0 bg-blue-100 rounded flex items-center justify-center p-4">
+      <div class="div h-[8em] w-[15em] bg-white m-auto rounded-[1em] overflow-hidden relative group p-2 z-0">
+        <div class="circle absolute h-[5em] w-[5em] -top-[2.5em] -right-[2.5em] rounded-full bg-[#FF5800] group-hover:scale-[800%] duration-500 z-[-1] op"></div>
+        <button class="text-[0.8em] absolute bottom-[1em] left-[1em] text-[#6C3082] group-hover:text-[white] duration-500">
+          <span class="relative before:h-[0.16em] before:absolute before:w-full before:content-[''] before:bg-[#6C3082] group-hover:before:bg-[white] duration-300 before:bottom-0 before:left-0">Mas Informacion</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <h1 class="z-20 font-bold font-Poppin group-hover:text-white duration-500 text-[1.4em]">Tailwind</h1>
+      </div>
+    </div>
+    <!-- 70% -->
+    <div class="w-[70%] flex-shrink-0 bg-green-100 rounded p-4 overflow-auto">
+      <pre class="text-sm font-mono whitespace-pre-wrap bg-white p-4 rounded-lg border border-gray-200">
+&lt;!-- html y css = tailwind --&gt;
+&lt;div class=&quot;div h-[8em] w-[15em] bg-white m-auto rounded-[1em] overflow-hidden relative group p-2 z-0&quot;&gt;
+  &lt;div class=&quot;circle absolute h-[5em] w-[5em] -top-[2.5em] -right-[2.5em] rounded-full bg-[#FF5800] group-hover:scale-[800%] duration-500 z-[-1] op&quot;&gt;&lt;/div&gt;
+
+  &lt;button class=&quot;text-[0.8em] absolute bottom-[1em] left-[1em] text-[#6C3082] group-hover:text-[white] duration-500&quot;&gt;
+    &lt;span class=&quot;relative before:h-[0.16em] before:absolute before:w-full before:content-[''] before:bg-[#6C3082] group-hover:before:bg-[white] duration-300 before:bottom-0 before:left-0&quot;&gt;Mas informacion&lt;/span&gt;
+    &lt;i class=&quot;fa-solid fa-arrow-right&quot;&gt;&lt;/i&gt;
+  &lt;/button&gt;
+
+  &lt;h1 class=&quot;z-20 font-bold font-Poppin group-hover:text-white duration-500 text-[1.4em]&quot;&gt;
+    tailwind
+  &lt;/h1&gt;
+&lt;/div&gt;
+      </pre>
+    </div>
+  </div>
+
+  <!-- Fila 3 -->
+  <div class="flex w-full max-w-[1000px] h-[300px] gap-4">
+    <!-- 30% -->
+    <div class="w-[30%] flex-shrink-0 bg-blue-100 rounded flex items-center justify-center p-4">
+      <label class="relative flex items-center cursor-pointer group">
+        <input class="peer sr-only" type="checkbox" />
+        <div
+          class="w-8 h-8 rounded-lg bg-white border-2 border-purple-500 transition-all duration-300 ease-in-out peer-checked:bg-gradient-to-br from-purple-500 to-pink-500 peer-checked:border-0 peer-checked:rotate-12 after:content-[''] after:absolute after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:w-5 after:h-5 after:opacity-0 after:bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpbmUgcG9pbnRzPSIyMCA2IDkgMTcgNCAxMiI+PC9wb2x5bGluZT48L3N2Zz4=')] after:bg-contain after:bg-no-repeat peer-checked:after:opacity-100 after:transition-opacity after:duration-300 hover:shadow-[0_0_15px_rgba(168,85,247,0.5)]"
+        ></div>
+        <span class="ml-3 text-sm font-medium text-gray-900">Gradient Check</span>
+      </label>
+    </div>
+    <!-- 70% -->
+    <div class="w-[70%] flex-shrink-0 bg-green-100 rounded p-4 overflow-auto">
+      <pre class="text-sm font-mono whitespace-pre-wrap bg-white p-4 rounded-lg border border-gray-200">
+&lt;!-- html y css = tailwind --&gt;
+&lt;label class="relative flex items-center cursor-pointer group"&gt;
+  &lt;input class="peer sr-only" type="checkbox" /&gt;
+  &lt;div
+    class="w-8 h-8 rounded-lg bg-white border-2 border-purple-500 transition-all duration-300 ease-in-out peer-checked:bg-gradient-to-br from-purple-500 to-pink-500 peer-checked:border-0 peer-checked:rotate-12 after:content-[''] after:absolute after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:w-5 after:h-5 after:opacity-0 after:bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpbmUgcG9pbnRzPSIyMCA2IDkgMTcgNCAxMiI+PC9wb2x5bGluZT48L3N2Zz4=')] after:bg-contain after:bg-no-repeat peer-checked:after:opacity-100 after:transition-opacity after:duration-300 hover:shadow-[0_0_15px_rgba(168,85,247,0.5)]"
+  &gt;&lt;/div&gt;
+  &lt;span class="ml-3 text-sm font-medium text-gray-900"&gt;Gradient Check&lt;/span&gt;
+&lt;/label&gt;
+      </pre>
+    </div>
+  </div>
+
+  <!-- Fila 4 (ajustada a 30/70) -->
+  <div class="flex w-full max-w-[1000px] h-[300px] gap-4">
+    <!-- 30% -->
+    <div class="w-[30%] flex-shrink-0 bg-blue-100 rounded flex items-center justify-center p-4">
+     <!-- From Uiverse.io by Javierrocadev --> 
+<label class="relative inline-flex items-center cursor-pointer">
+  <input class="sr-only peer" value="" type="checkbox">
+  <div class="group peer ring-2  bg-gradient-to-bl from-neutral-800 via-neutral-700 to-neutral-600  rounded-full outline-none duration-1000 after:duration-300 w-24 h-12  shadow-md  peer-focus:outline-none  after:content-[''] after:rounded-full after:absolute after:[background:#0D2B39]   peer-checked:after:rotate-180 after:[background:conic-gradient(from_135deg,_#b2a9a9,_#b2a8a8,_#ffffff,_#d7dbd9_,_#ffffff,_#b2a8a8)]  after:outline-none after:h-10 after:w-10 after:top-1 after:left-1   peer-checked:after:translate-x-12 peer-hover:after:scale-125">
+  </div>
+</label>
+
+    </div>
+    <!-- 70% -->
+    <div class="w-[70%] flex-shrink-0 bg-green-100 rounded p-4 overflow-auto">
+      <pre class="text-sm font-mono whitespace-pre-wrap bg-white p-4 rounded-lg border border-gray-200">
+  <code>&lt;!--html y css = tailwind--&gt;
+&lt;label class=&quot;relative inline-flex items-center cursor-pointer&quot;&gt;
+  &lt;input class=&quot;sr-only peer&quot; value=&quot;&quot; type=&quot;checkbox&quot;&gt;
+  &lt;div class=&quot;group peer ring-2 bg-gradient-to-bl from-neutral-800 via-neutral-700 to-neutral-600 rounded-full outline-none duration-1000 after:duration-300 w-24 h-12 shadow-md peer-focus:outline-none after:content-[''] after:rounded-full after:absolute after:[background:#0D2B39] peer-checked:after:rotate-180 after:[background:conic-gradient(from_135deg,_#b2a9a9,_#b2a8a8,_#ffffff,_#d7dbd9_,_#ffffff,_#b2a8a8)] after:outline-none after:h-10 after:w-10 after:top-1 after:left-1 peer-checked:after:translate-x-12 peer-hover:after:scale-125&quot;&gt;
+  &lt;/div&gt;
+&lt;/label&gt;
+</code>
+</pre>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

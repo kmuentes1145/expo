@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "tailwindcss": "^4.1.17"
+  },
+
+  "scripts": {
+    "tailwind": "npx @tailwindcss/cli -i ./src/input.css -o ./public/estilos.css --watch"
+  }
+}
